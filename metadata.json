@@ -1,0 +1,7 @@
+{
+  "name": "React Image Capture & Upload",
+  "description": "A simple web application to capture an image from the device's camera or upload one from the local file system. The resulting image can then be displayed and saved.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
